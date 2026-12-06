@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated": "2026-12-06T07:35:00.443857+09:00",
+  "updated": "2026-12-07T07:36:16.919170+09:00",
   "feeds": {
     "gamboo": {
       "status": "unavailable",
@@ -1902,7 +1902,7 @@
     },
     "kdreams": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "【DERUCA】システムメンテナンスのお知らせ（2026年12月）",
@@ -2312,16 +2312,16 @@
     },
     "chariloto": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
-          "title": "【Perfecta Navi】レースレポート掲載中！【別府競輪G3・伊勢崎ナイターG2】",
+          "title": "【Perfecta Navi】レースレポート掲載中！【別府競輪G3・伊勢崎G2】",
           "url": "https://www.chariloto.com/articles/7626",
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "別府競輪開設76周年記念「オランダ王国友好杯」G3",
             "3日目",
@@ -2333,6 +2333,7 @@
             "PerfectaNavi"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2377,7 +2378,6 @@
               "caption": ""
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -3127,7 +3127,7 @@
     },
     "autorace-campaign": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "情報 1年の感謝を込めて！年末大感謝祭キャンペーン ～31日(木)",
@@ -3293,7 +3293,7 @@
     },
     "autorace-event": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "情報 【選手からドリンク提供も！】12/5(土)・12(土)・20(日)「HUB川口店」にて選手出演イベント開催！",
@@ -3853,12 +3853,12 @@
     },
     "autorace-update": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": []
     },
     "netkeirin": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "キャンペーン 【予告】12/7からキャンペーン仕様変更！投票額の最大5%ボーナスマネー還元に",
@@ -4067,7 +4067,7 @@
     },
     "minnano": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "00:00 【12月10日～12月13日】「佐世保競輪G3」みんなの競輪 オリジナル攻略データ《特製グッズプレゼント有り》",
@@ -4076,7 +4076,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "T10d4,12月10日(木)～12月13日(日)は、「佐世保競輪G3・九十九島賞争奪戦」開催！本ページでは、予想に役立つオリジナル攻略データをご紹介！",
             "【「佐世保競輪G3」みんなの競輪オリジナル攻略データ】",
@@ -4133,6 +4133,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -4343,7 +4344,6 @@
               "text": "※対象開催が中止・順延となった場合、本キャンペーンも中止・順延いたします。1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月10日～12月13日】「佐世保競輪G3」みんなの競輪 オリジナル攻略データ《特製グッズプレゼント有り》\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/06 00:00\"}]]}],\"$L2b\",[\"$\",\"$L2c\",null,{\"htmlContent\":\"$2d\"}]]}]}]}],\"$L2e\"]}]]}],\"$L2f\"]}]"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -4353,7 +4353,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "2026年12月6日（日）、「別府競輪G3」の「決勝レース（第12R）」に投票（ワイド・重勝式を除く）された方に、ご投票金額の最大5%分のポイントをプレゼント！",
             "【キャンペーン対象日・対象レース】",
@@ -4376,6 +4376,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -4450,7 +4451,6 @@
               "text": "※明らかな同一ユーザーによる複数アカウントでの投票は、キャンペーン対象外となります。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -5200,7 +5200,7 @@
     },
     "tipstar": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "【12/4～12/15】ちょこっとチャージでちょこっといいこと",
@@ -8334,7 +8334,7 @@
     },
     "pist6": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "2026年11月・12月のイベントスケジュールのご案内",
@@ -10346,7 +10346,7 @@
     },
     "betimo": {
       "status": "ok",
-      "last_success": "2026-12-06T07:35:00.443857+09:00",
+      "last_success": "2026-12-07T07:36:16.919170+09:00",
       "items": [
         {
           "title": "Betimo、みんなの銀行と「金融を活用した価値共創にかかる基本合意書」を締結",
