@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated": "2026-12-08T13:46:17.695654+09:00",
+  "updated": "2026-12-09T10:37:53.362207+09:00",
   "feeds": {
     "gamboo": {
       "status": "unavailable",
@@ -1902,8 +1902,61 @@
     },
     "kdreams": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
+        {
+          "title": "12/8 小倉競輪(2日目)第1レース中止について",
+          "url": "https://info2.kdreams.jp/entry/2026/12/08/160929",
+          "date": "2026-12-08",
+          "feed": "kdreams",
+          "site": "楽天Kドリームス",
+          "section": "インフォメーション",
+          "new": true,
+          "body": [
+            "12月 8 日(火) 小倉競輪(2日目)第1レースは中止となりました。 第1レースの車券は全て返還となります。",
+            "■返還されたデルカポイントの確認方法 【PC・スマートフォンサイト】 マイページ＞デルカマイページ＞利用履歴 【アプリ】 その他＞マイページ＞デルカマイページ＞利用履歴",
+            "お客様にはご迷惑をおかけしますが、ご理解ご了承の程よろしくお願いいたします。",
+            "<投票会員規約 第11条(勝者投票方法)>",
+            "keirin.kdreams.jp"
+          ],
+          "note": "",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "12月 8 日(火) 小倉競輪(2日目)第1レースは中止となりました。 第1レースの車券は全て返還となります。"
+            },
+            {
+              "type": "text",
+              "text": "■返還されたデルカポイントの確認方法 【PC・スマートフォンサイト】 マイページ＞デルカマイページ＞利用履歴 【アプリ】 その他＞マイページ＞デルカマイページ＞利用履歴"
+            },
+            {
+              "type": "text",
+              "text": "お客様にはご迷惑をおかけしますが、ご理解ご了承の程よろしくお願いいたします。"
+            },
+            {
+              "type": "text",
+              "text": "<投票会員規約 第11条(勝者投票方法)>",
+              "links": [
+                {
+                  "text": "<投票会員規約 第11条(勝者投票方法)>",
+                  "href": "https://keirin.kdreams.jp/info/consent/userpolicy/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "keirin.kdreams.jp",
+              "links": [
+                {
+                  "text": "keirin.kdreams.jp",
+                  "href": "https://keirin.kdreams.jp/info/consent/userpolicy/"
+                }
+              ]
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
         {
           "title": "オランダ王国友好杯(G3)別府競輪場 楽天Kドリームス現場スタッフより",
           "url": "https://info2.kdreams.jp/entry/2026/12/07/100000",
@@ -1911,7 +1964,7 @@
           "feed": "kdreams",
           "site": "楽天Kドリームス",
           "section": "インフォメーション",
-          "new": true,
+          "new": false,
           "body": [
             "こんにちは！楽天Kドリームス現場スタッフです。 別府競輪場で12月3日(木)～12月6日(日)に オランダ王国友好杯(G3) が開催⤴ 開催3日目と最終日の2日間、楽天Kドリームスブースを出店いたしました 。",
             "久々に出店させていただいた別府競輪場⤴ 競輪温泉 も健在で良い具合に自然と調和したとても素敵なロケーションでした。",
@@ -1923,6 +1976,7 @@
             "gp2026.tairakeirin.com"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -1963,7 +2017,6 @@
               ]
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2286,65 +2339,144 @@
             }
           ],
           "link_version": 1
-        },
-        {
-          "title": "【12月】楽天Kドリームスブース営業スケジュール",
-          "url": "https://info2.kdreams.jp/entry/2026/11/24/090000",
-          "date": "2026-11-24",
-          "feed": "kdreams",
-          "site": "楽天Kドリームス",
-          "section": "インフォメーション",
-          "new": false,
-          "body": [
-            "12月の楽天Kドリームスブースの営業スケジュールのご案内です。 ※スケジュールやキャンペーン内容は変更となる場合があります。何卒ご了承ください。 ※青字の開催はくじ引きキャンペーンを実施予定です。",
-            "日程：名古屋競輪場開催日(本場・場外) 非開催日：12月7日(月)～12月9日(水) 場所：名古屋競輪場 正面スタンド特別観覧席3F 時間：10:00～15:00 ※ 12月30日(水)・12月31(木)は19:00まで",
-            "■最新情報は こちら ■特別観覧席の詳細は こちら",
-            "日程：12月5日(土)～12月6日(日) 場所：別府競輪場 時間：開門～16:00",
-            "日程：12月28日(月)～12月30日(水) 場所：いわき平競輪場 時間：開門～16:00",
-            "ブースでのデルカチャージは 手数料無料！ チャージ受付、操作方法のご案内などスタッフへお声かけください。 皆様のご来場をお待ちしております。"
-          ],
-          "note": "",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "12月の楽天Kドリームスブースの営業スケジュールのご案内です。 ※スケジュールやキャンペーン内容は変更となる場合があります。何卒ご了承ください。 ※青字の開催はくじ引きキャンペーンを実施予定です。"
-            },
-            {
-              "type": "text",
-              "text": "日程：名古屋競輪場開催日(本場・場外) 非開催日：12月7日(月)～12月9日(水) 場所：名古屋競輪場 正面スタンド特別観覧席3F 時間：10:00～15:00 ※ 12月30日(水)・12月31(木)は19:00まで"
-            },
-            {
-              "type": "text",
-              "text": "■最新情報は こちら ■特別観覧席の詳細は こちら",
-              "links": [
-                {
-                  "text": "こちら",
-                  "href": "https://info2.kdreams.jp/entry/2021/04/04/170000"
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": "日程：12月5日(土)～12月6日(日) 場所：別府競輪場 時間：開門～16:00"
-            },
-            {
-              "type": "text",
-              "text": "日程：12月28日(月)～12月30日(水) 場所：いわき平競輪場 時間：開門～16:00"
-            },
-            {
-              "type": "text",
-              "text": "ブースでのデルカチャージは 手数料無料！ チャージ受付、操作方法のご案内などスタッフへお声かけください。 皆様のご来場をお待ちしております。"
-            }
-          ],
-          "link_version": 1
         }
       ]
     },
     "chariloto": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
+        {
+          "title": "【200名様にちゃんぽんが当たる！】佐世保G3「九十九島賞争奪戦」投票キャンペーン！",
+          "url": "https://www.chariloto.com/articles/7566",
+          "date": "2026-12-08",
+          "feed": "chariloto",
+          "site": "チャリロト",
+          "section": "ニュース",
+          "new": true,
+          "body": [
+            "キャンペーンに応募する",
+            "会員登録はこちら",
+            "いつもチャリロトをご利用いただき、ありがとうございます。",
+            "12月10日（木）～ 12月13日（日）に佐世保競輪場で開催されるG3「九十九島賞争奪戦」にて、",
+            "合計1万円以上投票",
+            "していただいたネット会員様の中から",
+            "抽選で200名様",
+            "に",
+            "「ぺーちゃんねる」でもおなじみの加藤慎平さんオススメの長崎ちゃんぽん",
+            "をプレゼントいたします！",
+            "かん水を使わず生麺をじっくり熟成・乾燥させたノンフライ麺に、旨みたっぷりの豚骨ベーススープが絶妙に絡み合います。",
+            "お好みの野菜や魚介を合わせて、ご自宅で本格的な一杯をお楽しみください。",
+            "【内容】",
+            "・ちゃんぽん麺：80g × 24食",
+            "・長崎ちゃんぽんスープ：19.5g × 24袋",
+            "岐阜のレジェンド・元グランプリレーサー加藤慎平さんより",
+            "佐世保の熱いレースと一緒に楽しんでほしいのが、長崎名物の「長崎ちゃんぽん」！",
+            "野菜の甘み、魚介の風味、豚骨のコク。",
+            "個性の違う具材が一つの丼の中で合わさって最高の味を生み出すところは、",
+            "たくさんの人と一緒に「ぺーちゃんねる」を作り上げている今の僕にも通じるものがあるんですよね。",
+            "現役時代からお世話になってきた、心も身体も満たされる一杯。",
+            "皆さんもぜひ、この本場の味をゲットしてください！"
+          ],
+          "note": "",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "キャンペーンに応募する"
+            },
+            {
+              "type": "text",
+              "text": "会員登録はこちら"
+            },
+            {
+              "type": "text",
+              "text": "いつもチャリロトをご利用いただき、ありがとうございます。"
+            },
+            {
+              "type": "text",
+              "text": "12月10日（木）～ 12月13日（日）に佐世保競輪場で開催されるG3「九十九島賞争奪戦」にて、"
+            },
+            {
+              "type": "text",
+              "text": "合計1万円以上投票"
+            },
+            {
+              "type": "text",
+              "text": "していただいたネット会員様の中から"
+            },
+            {
+              "type": "text",
+              "text": "抽選で200名様"
+            },
+            {
+              "type": "text",
+              "text": "に"
+            },
+            {
+              "type": "text",
+              "text": "「ぺーちゃんねる」でもおなじみの加藤慎平さんオススメの長崎ちゃんぽん"
+            },
+            {
+              "type": "text",
+              "text": "をプレゼントいたします！"
+            },
+            {
+              "type": "text",
+              "text": "かん水を使わず生麺をじっくり熟成・乾燥させたノンフライ麺に、旨みたっぷりの豚骨ベーススープが絶妙に絡み合います。"
+            },
+            {
+              "type": "text",
+              "text": "お好みの野菜や魚介を合わせて、ご自宅で本格的な一杯をお楽しみください。"
+            },
+            {
+              "type": "text",
+              "text": "【内容】"
+            },
+            {
+              "type": "text",
+              "text": "・ちゃんぽん麺：80g × 24食"
+            },
+            {
+              "type": "text",
+              "text": "・長崎ちゃんぽんスープ：19.5g × 24袋"
+            },
+            {
+              "type": "image",
+              "src": "images/2337afe44bf203d91815c48c.jpg",
+              "caption": ""
+            },
+            {
+              "type": "text",
+              "text": "岐阜のレジェンド・元グランプリレーサー加藤慎平さんより"
+            },
+            {
+              "type": "text",
+              "text": "佐世保の熱いレースと一緒に楽しんでほしいのが、長崎名物の「長崎ちゃんぽん」！"
+            },
+            {
+              "type": "text",
+              "text": "野菜の甘み、魚介の風味、豚骨のコク。"
+            },
+            {
+              "type": "text",
+              "text": "個性の違う具材が一つの丼の中で合わさって最高の味を生み出すところは、"
+            },
+            {
+              "type": "text",
+              "text": "たくさんの人と一緒に「ぺーちゃんねる」を作り上げている今の僕にも通じるものがあるんですよね。"
+            },
+            {
+              "type": "text",
+              "text": "現役時代からお世話になってきた、心も身体も満たされる一杯。"
+            },
+            {
+              "type": "text",
+              "text": "皆さんもぜひ、この本場の味をゲットしてください！"
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
         {
           "title": "【メンテナンス】12/8（火）レース終了後のサービスメンテナンスについて",
           "url": "https://www.chariloto.com/articles/7632",
@@ -2352,7 +2484,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "いつもチャリロトをご利用いただきありがとうございます。",
             "下記の期間におきまして、システムメンテナンス実施に伴いサービスが停止いたしますので、お知らせいたします。",
@@ -2360,6 +2492,7 @@
             "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2378,7 +2511,6 @@
               "text": "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2388,7 +2520,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "いつもチャリロトをご利用いただきありがとうございます。",
             "システムメンテナンス実施に伴い、下記の期間チャリロトアプリでもメンテナンスを実施いたします。 メンテナンス中はアプリをご利用いただけませんのでご注意ください。",
@@ -2396,6 +2528,7 @@
             "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2414,7 +2547,6 @@
               "text": "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2424,7 +2556,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "NEW",
             "キャンペーンに応募する",
@@ -2455,6 +2587,7 @@
             "キャンペーンに応募する"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2576,7 +2709,6 @@
               "text": "キャンペーンに応募する"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2586,7 +2718,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "宇都宮競輪 F1 「日刊スポーツＮＥＷＳ杯」",
             "2026年12月8日（火）～ 12月10日（木）",
@@ -2597,6 +2729,7 @@
             "上記対象開催の車券を当サイトより合計1,000円以上ご投票されたお客様が対象。 全ての券種（競輪通常車券）が対象です。"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "image",
@@ -2643,7 +2776,6 @@
               "text": "上記対象開催の車券を当サイトより合計1,000円以上ご投票されたお客様が対象。 全ての券種（競輪通常車券）が対象です。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2653,7 +2785,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "順位 ｜ 選手名 ｜ 級班/期別 ｜ 府県 ｜ 獲得賞金",
             "1位 ｜ 古性 優作 日本選手権競輪 優勝 高松宮記念杯競輪 優勝 SS/100期 大阪 292,263,096円 ｜ SS/100期 ｜ 大阪 ｜ 292,263,096円",
@@ -2729,6 +2861,7 @@
             "20位 ｜ 高木 萌那 ｜ L1/126期 ｜ 福岡 ｜ 16,577,000円"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -3019,7 +3152,6 @@
               "text": "20位 ｜ 高木 萌那 ｜ L1/126期 ｜ 福岡 ｜ 16,577,000円"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -3329,47 +3461,6 @@
             }
           ],
           "link_version": 1
-        },
-        {
-          "title": "【復旧】払戻金の精算手続き再開のお知らせ",
-          "url": "https://www.chariloto.com/articles/7620",
-          "date": "2026-12-02",
-          "feed": "chariloto",
-          "site": "チャリロト",
-          "section": "ニュース",
-          "new": false,
-          "body": [
-            "本日発生しておりました、払戻金の精算手続きがご利用いただけない事象につきまして、現在は復旧し、通常どおりご利用いただける状態となっております。",
-            "発生日時：2026/12/02 15:30～16:10",
-            "発生事象：払戻金の精算手続きがご利用いただけない",
-            "影響範囲：チャリロトサイト・チャリロトアプリ・チャリカ",
-            "ご利用のお客様には、ご不便とご迷惑をおかけしましたことを深くお詫び申し上げます。"
-          ],
-          "note": "",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "本日発生しておりました、払戻金の精算手続きがご利用いただけない事象につきまして、現在は復旧し、通常どおりご利用いただける状態となっております。"
-            },
-            {
-              "type": "text",
-              "text": "発生日時：2026/12/02 15:30～16:10"
-            },
-            {
-              "type": "text",
-              "text": "発生事象：払戻金の精算手続きがご利用いただけない"
-            },
-            {
-              "type": "text",
-              "text": "影響範囲：チャリロトサイト・チャリロトアプリ・チャリカ"
-            },
-            {
-              "type": "text",
-              "text": "ご利用のお客様には、ご不便とご迷惑をおかけしましたことを深くお詫び申し上げます。"
-            }
-          ],
-          "link_version": 1
         }
       ]
     },
@@ -3381,7 +3472,7 @@
     },
     "autorace-campaign": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
         {
           "title": "情報 1年の感謝を込めて！年末大感謝祭キャンペーン ～31日(木)",
@@ -3547,7 +3638,7 @@
     },
     "autorace-event": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
         {
           "title": "情報 【選手からドリンク提供も！】12/5(土)・12(土)・20(日)「HUB川口店」にて選手出演イベント開催！",
@@ -4107,12 +4198,12 @@
     },
     "autorace-update": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": []
     },
     "netkeirin": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
         {
           "title": "キャンペーン 【予告】12/7からキャンペーン仕様変更！投票額の最大5%ボーナスマネー還元に",
@@ -4321,8 +4412,45 @@
     },
     "minnano": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
+        {
+          "title": "16:05 【緊急】本日の「小倉競輪1R」は中止となりました。",
+          "url": "https://bet.minnano-keirin.com/info/24326",
+          "date": "2026-12-08",
+          "feed": "minnano",
+          "site": "みんなの競輪",
+          "section": "お知らせ",
+          "new": true,
+          "body": [
+            "いつも「みんなの競輪」をご利用くださいましてありがとうございます。",
+            "本日開催の「小倉競輪1R」は中止となりました。",
+            "ご購入いただきました車券は返還となります。",
+            "お客様にはご迷惑をおかけいたしますが、ご了承くださいますようお願いいたします。"
+          ],
+          "note": "",
+          "body_extractor": "minnano-flight-v2",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "いつも「みんなの競輪」をご利用くださいましてありがとうございます。"
+            },
+            {
+              "type": "text",
+              "text": "本日開催の「小倉競輪1R」は中止となりました。"
+            },
+            {
+              "type": "text",
+              "text": "ご購入いただきました車券は返還となります。"
+            },
+            {
+              "type": "text",
+              "text": "お客様にはご迷惑をおかけいたしますが、ご了承くださいますようお願いいたします。"
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
         {
           "title": "00:00 【12月10日～12月13日】「佐世保競輪G3」みんなの競輪 オリジナル攻略データ《特製グッズプレゼント有り》",
           "url": "https://bet.minnano-keirin.com/info/28889",
@@ -4708,173 +4836,6 @@
           "link_version": 1
         },
         {
-          "title": "00:00 【12月1日限定】チャージで2人に1人！青森県産りんごが当たる！",
-          "url": "https://bet.minnano-keirin.com/info/28733",
-          "date": "2026-12-01",
-          "feed": "minnano",
-          "site": "みんなの競輪",
-          "section": "お知らせ",
-          "new": false,
-          "body": [
-            "Tc16,",
-            "※賞品画像はイメージです",
-            "※賞品の発送にあたり、当選者の方には後日、登録メールアドレス宛にお届け先住所および賞品のお受け取りに関する確認メールをお送りいたします。メールに記載の案内に従い、期限内にご回答いただきますようお願いいたします。",
-            "12月1日（火）に「みんなの競輪」で10万円以上のチャージ（払戻金チャージを除く）を行い、応募フォームからエントリーされた方の中から、2人に1人に青森県産りんごをプレゼント！",
-            "【キャンペーン対象日】",
-            "・12月1日（火）",
-            "【抽選予定日】",
-            "・12月2日（水）",
-            "【エントリー方法】",
-            "・キャンペーン対象期間中において、以下のエントリー条件を満たすこと。",
-            "(1)10万円以上のチャージ（払戻金チャージを除く）",
-            "(2)本フォーム内の「応募する」ボタンを押下してエントリー",
-            "【賞品（2人に1人が当選）】",
-            "・《青森県産りんご》 2kg",
-            "※個数は重量によって変動します。",
-            "※賞品は抽選のうえ、当選された方へ後日お届けいたします。",
-            "【はずれた方にもダブルチャンス！】",
-            "惜しくもご当選とならなかった方の中から抽選で5名様に、高級ふりかけパックをプレゼント！",
-            "※賞品は抽選のうえ、当選された方へ後日お届けいたします。",
-            "【本キャンペーン注意事項】",
-            "※本キャンペーンは応募フォームよりエントリーが必要となります。",
-            "※キャンペーン対象期間中に10万円以上のチャージ（払戻金チャージを除く）を行った方が対象となります。",
-            "※ご当選時の賞品は、みんなの競輪にご登録の住所に発送いたします。事前にご登録の住所をご確認ください。",
-            "※賞品の発送後、住所不明、長期不在、受取拒否、その他お客様のご都合により賞品が返送された場合、原則として再発送は行わず、当選を無効とさせていただく場合がございます。",
-            "※キャンペーンの開催期間、および賞品発送時期は予告なく変更となる場合がございます。",
-            "※条件を満たしていない場合、本キャンペーンの対象外となります。",
-            "※その他、本キャンペーンは予告なく内容の変更・または中止となる場合がございます。",
-            "【賞品に関する注意事項】",
-            "※発送元は提携企業となります。",
-            "※賞味期限／消費期限は商品ごとに異なります。ご注意ください。1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月1日限定】チャージで2人に1人！青森県産りんごが当たる！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/01 00:00\"}]]}],\"$L2b\",[\"$\",\"$L2c\",null,{\"htmlContent\":\"$2d\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/security-policy\",\"children\":\"情報セキュリティ方針\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/faq\",\"children\":\"よくある質問\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/contact\",\"children\":\"お問い合わせ\"}]]}],[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-5 md:flex-row md:flex-wrap md:gap-x-7 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/login/gamble-notice\",\"className\":\"flex items-center gap-2\",\"children\":[[\"$\",\"div\",null,{\"children\":\"車券の購入は20歳になってから、競輪は適度に楽しみましょう\"}],[\"$\",\"svg\",null,{\"width\":8,\"height\":12,\"viewBox\":\"0 0 8 12\",\"fill\":\"none\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":\"$L2e\"}]]}],\"$L2f\",\"$L30\"]}],\"$L31\"]}]}]]}]]}],\"$L32\"]}]"
-          ],
-          "note": "",
-          "body_extractor": "minnano-flight-v2",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "Tc16,"
-            },
-            {
-              "type": "text",
-              "text": "※賞品画像はイメージです"
-            },
-            {
-              "type": "text",
-              "text": "※賞品の発送にあたり、当選者の方には後日、登録メールアドレス宛にお届け先住所および賞品のお受け取りに関する確認メールをお送りいたします。メールに記載の案内に従い、期限内にご回答いただきますようお願いいたします。"
-            },
-            {
-              "type": "text",
-              "text": "12月1日（火）に「みんなの競輪」で10万円以上のチャージ（払戻金チャージを除く）を行い、応募フォームからエントリーされた方の中から、2人に1人に青森県産りんごをプレゼント！"
-            },
-            {
-              "type": "text",
-              "text": "【キャンペーン対象日】"
-            },
-            {
-              "type": "text",
-              "text": "・12月1日（火）"
-            },
-            {
-              "type": "text",
-              "text": "【抽選予定日】"
-            },
-            {
-              "type": "text",
-              "text": "・12月2日（水）"
-            },
-            {
-              "type": "text",
-              "text": "【エントリー方法】"
-            },
-            {
-              "type": "text",
-              "text": "・キャンペーン対象期間中において、以下のエントリー条件を満たすこと。"
-            },
-            {
-              "type": "text",
-              "text": "(1)10万円以上のチャージ（払戻金チャージを除く）"
-            },
-            {
-              "type": "text",
-              "text": "(2)本フォーム内の「応募する」ボタンを押下してエントリー"
-            },
-            {
-              "type": "text",
-              "text": "【賞品（2人に1人が当選）】"
-            },
-            {
-              "type": "text",
-              "text": "・《青森県産りんご》 2kg"
-            },
-            {
-              "type": "text",
-              "text": "※個数は重量によって変動します。"
-            },
-            {
-              "type": "text",
-              "text": "※賞品は抽選のうえ、当選された方へ後日お届けいたします。"
-            },
-            {
-              "type": "text",
-              "text": "【はずれた方にもダブルチャンス！】"
-            },
-            {
-              "type": "text",
-              "text": "惜しくもご当選とならなかった方の中から抽選で5名様に、高級ふりかけパックをプレゼント！"
-            },
-            {
-              "type": "text",
-              "text": "※賞品は抽選のうえ、当選された方へ後日お届けいたします。"
-            },
-            {
-              "type": "text",
-              "text": "【本キャンペーン注意事項】"
-            },
-            {
-              "type": "text",
-              "text": "※本キャンペーンは応募フォームよりエントリーが必要となります。"
-            },
-            {
-              "type": "text",
-              "text": "※キャンペーン対象期間中に10万円以上のチャージ（払戻金チャージを除く）を行った方が対象となります。"
-            },
-            {
-              "type": "text",
-              "text": "※ご当選時の賞品は、みんなの競輪にご登録の住所に発送いたします。事前にご登録の住所をご確認ください。"
-            },
-            {
-              "type": "text",
-              "text": "※賞品の発送後、住所不明、長期不在、受取拒否、その他お客様のご都合により賞品が返送された場合、原則として再発送は行わず、当選を無効とさせていただく場合がございます。"
-            },
-            {
-              "type": "text",
-              "text": "※キャンペーンの開催期間、および賞品発送時期は予告なく変更となる場合がございます。"
-            },
-            {
-              "type": "text",
-              "text": "※条件を満たしていない場合、本キャンペーンの対象外となります。"
-            },
-            {
-              "type": "text",
-              "text": "※その他、本キャンペーンは予告なく内容の変更・または中止となる場合がございます。"
-            },
-            {
-              "type": "text",
-              "text": "【賞品に関する注意事項】"
-            },
-            {
-              "type": "text",
-              "text": "※発送元は提携企業となります。"
-            },
-            {
-              "type": "text",
-              "text": "※賞味期限／消費期限は商品ごとに異なります。ご注意ください。1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月1日限定】チャージで2人に1人！青森県産りんごが当たる！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/01 00:00\"}]]}],\"$L2b\",[\"$\",\"$L2c\",null,{\"htmlContent\":\"$2d\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/security-policy\",\"children\":\"情報セキュリティ方針\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/faq\",\"children\":\"よくある質問\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/contact\",\"children\":\"お問い合わせ\"}]]}],[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-5 md:flex-row md:flex-wrap md:gap-x-7 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/login/gamble-notice\",\"className\":\"flex items-center gap-2\",\"children\":[[\"$\",\"div\",null,{\"children\":\"車券の購入は20歳になってから、競輪は適度に楽しみましょう\"}],[\"$\",\"svg\",null,{\"width\":8,\"height\":12,\"viewBox\":\"0 0 8 12\",\"fill\":\"none\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":\"$L2e\"}]]}],\"$L2f\",\"$L30\"]}],\"$L31\"]}]}]]}]]}],\"$L32\"]}]"
-            }
-          ],
-          "link_version": 1
-        },
-        {
           "title": "00:00 【12月3日～12月6日】「別府競輪G3」みんなの競輪 オリジナル攻略データ《特製クオカードプレゼント有り》",
           "url": "https://bet.minnano-keirin.com/info/28035",
           "date": "2026-12-01",
@@ -5077,6 +5038,173 @@
             {
               "type": "text",
               "text": "※対象開催が中止・順延となった場合、本キャンペーンも中止・順延いたします。e:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L17\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L18\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月3日～12月6日】「別府競輪G3」みんなの競輪 オリジナル攻略データ《特製クオカードプレゼント有り》\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/11/23 00:00\"}]]}],\"$L19\",[\"$\",\"$L1a\",null,{\"htmlContent\":\"$1b\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[\"$L1c\",\"$L1d\",\"$L1e\"]}]}]]}]]}],\"$L1f\"]}]"
+            }
+          ],
+          "link_version": 1
+        },
+        {
+          "title": "00:00 【12月1日限定】チャージで2人に1人！青森県産りんごが当たる！",
+          "url": "https://bet.minnano-keirin.com/info/28733",
+          "date": "2026-12-01",
+          "feed": "minnano",
+          "site": "みんなの競輪",
+          "section": "お知らせ",
+          "new": false,
+          "body": [
+            "Tc16,",
+            "※賞品画像はイメージです",
+            "※賞品の発送にあたり、当選者の方には後日、登録メールアドレス宛にお届け先住所および賞品のお受け取りに関する確認メールをお送りいたします。メールに記載の案内に従い、期限内にご回答いただきますようお願いいたします。",
+            "12月1日（火）に「みんなの競輪」で10万円以上のチャージ（払戻金チャージを除く）を行い、応募フォームからエントリーされた方の中から、2人に1人に青森県産りんごをプレゼント！",
+            "【キャンペーン対象日】",
+            "・12月1日（火）",
+            "【抽選予定日】",
+            "・12月2日（水）",
+            "【エントリー方法】",
+            "・キャンペーン対象期間中において、以下のエントリー条件を満たすこと。",
+            "(1)10万円以上のチャージ（払戻金チャージを除く）",
+            "(2)本フォーム内の「応募する」ボタンを押下してエントリー",
+            "【賞品（2人に1人が当選）】",
+            "・《青森県産りんご》 2kg",
+            "※個数は重量によって変動します。",
+            "※賞品は抽選のうえ、当選された方へ後日お届けいたします。",
+            "【はずれた方にもダブルチャンス！】",
+            "惜しくもご当選とならなかった方の中から抽選で5名様に、高級ふりかけパックをプレゼント！",
+            "※賞品は抽選のうえ、当選された方へ後日お届けいたします。",
+            "【本キャンペーン注意事項】",
+            "※本キャンペーンは応募フォームよりエントリーが必要となります。",
+            "※キャンペーン対象期間中に10万円以上のチャージ（払戻金チャージを除く）を行った方が対象となります。",
+            "※ご当選時の賞品は、みんなの競輪にご登録の住所に発送いたします。事前にご登録の住所をご確認ください。",
+            "※賞品の発送後、住所不明、長期不在、受取拒否、その他お客様のご都合により賞品が返送された場合、原則として再発送は行わず、当選を無効とさせていただく場合がございます。",
+            "※キャンペーンの開催期間、および賞品発送時期は予告なく変更となる場合がございます。",
+            "※条件を満たしていない場合、本キャンペーンの対象外となります。",
+            "※その他、本キャンペーンは予告なく内容の変更・または中止となる場合がございます。",
+            "【賞品に関する注意事項】",
+            "※発送元は提携企業となります。",
+            "※賞味期限／消費期限は商品ごとに異なります。ご注意ください。1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月1日限定】チャージで2人に1人！青森県産りんごが当たる！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/01 00:00\"}]]}],\"$L2b\",[\"$\",\"$L2c\",null,{\"htmlContent\":\"$2d\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/security-policy\",\"children\":\"情報セキュリティ方針\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/faq\",\"children\":\"よくある質問\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/contact\",\"children\":\"お問い合わせ\"}]]}],[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-5 md:flex-row md:flex-wrap md:gap-x-7 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/login/gamble-notice\",\"className\":\"flex items-center gap-2\",\"children\":[[\"$\",\"div\",null,{\"children\":\"車券の購入は20歳になってから、競輪は適度に楽しみましょう\"}],[\"$\",\"svg\",null,{\"width\":8,\"height\":12,\"viewBox\":\"0 0 8 12\",\"fill\":\"none\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":\"$L2e\"}]]}],\"$L2f\",\"$L30\"]}],\"$L31\"]}]}]]}]]}],\"$L32\"]}]"
+          ],
+          "note": "",
+          "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Tc16,"
+            },
+            {
+              "type": "text",
+              "text": "※賞品画像はイメージです"
+            },
+            {
+              "type": "text",
+              "text": "※賞品の発送にあたり、当選者の方には後日、登録メールアドレス宛にお届け先住所および賞品のお受け取りに関する確認メールをお送りいたします。メールに記載の案内に従い、期限内にご回答いただきますようお願いいたします。"
+            },
+            {
+              "type": "text",
+              "text": "12月1日（火）に「みんなの競輪」で10万円以上のチャージ（払戻金チャージを除く）を行い、応募フォームからエントリーされた方の中から、2人に1人に青森県産りんごをプレゼント！"
+            },
+            {
+              "type": "text",
+              "text": "【キャンペーン対象日】"
+            },
+            {
+              "type": "text",
+              "text": "・12月1日（火）"
+            },
+            {
+              "type": "text",
+              "text": "【抽選予定日】"
+            },
+            {
+              "type": "text",
+              "text": "・12月2日（水）"
+            },
+            {
+              "type": "text",
+              "text": "【エントリー方法】"
+            },
+            {
+              "type": "text",
+              "text": "・キャンペーン対象期間中において、以下のエントリー条件を満たすこと。"
+            },
+            {
+              "type": "text",
+              "text": "(1)10万円以上のチャージ（払戻金チャージを除く）"
+            },
+            {
+              "type": "text",
+              "text": "(2)本フォーム内の「応募する」ボタンを押下してエントリー"
+            },
+            {
+              "type": "text",
+              "text": "【賞品（2人に1人が当選）】"
+            },
+            {
+              "type": "text",
+              "text": "・《青森県産りんご》 2kg"
+            },
+            {
+              "type": "text",
+              "text": "※個数は重量によって変動します。"
+            },
+            {
+              "type": "text",
+              "text": "※賞品は抽選のうえ、当選された方へ後日お届けいたします。"
+            },
+            {
+              "type": "text",
+              "text": "【はずれた方にもダブルチャンス！】"
+            },
+            {
+              "type": "text",
+              "text": "惜しくもご当選とならなかった方の中から抽選で5名様に、高級ふりかけパックをプレゼント！"
+            },
+            {
+              "type": "text",
+              "text": "※賞品は抽選のうえ、当選された方へ後日お届けいたします。"
+            },
+            {
+              "type": "text",
+              "text": "【本キャンペーン注意事項】"
+            },
+            {
+              "type": "text",
+              "text": "※本キャンペーンは応募フォームよりエントリーが必要となります。"
+            },
+            {
+              "type": "text",
+              "text": "※キャンペーン対象期間中に10万円以上のチャージ（払戻金チャージを除く）を行った方が対象となります。"
+            },
+            {
+              "type": "text",
+              "text": "※ご当選時の賞品は、みんなの競輪にご登録の住所に発送いたします。事前にご登録の住所をご確認ください。"
+            },
+            {
+              "type": "text",
+              "text": "※賞品の発送後、住所不明、長期不在、受取拒否、その他お客様のご都合により賞品が返送された場合、原則として再発送は行わず、当選を無効とさせていただく場合がございます。"
+            },
+            {
+              "type": "text",
+              "text": "※キャンペーンの開催期間、および賞品発送時期は予告なく変更となる場合がございます。"
+            },
+            {
+              "type": "text",
+              "text": "※条件を満たしていない場合、本キャンペーンの対象外となります。"
+            },
+            {
+              "type": "text",
+              "text": "※その他、本キャンペーンは予告なく内容の変更・または中止となる場合がございます。"
+            },
+            {
+              "type": "text",
+              "text": "【賞品に関する注意事項】"
+            },
+            {
+              "type": "text",
+              "text": "※発送元は提携企業となります。"
+            },
+            {
+              "type": "text",
+              "text": "※賞味期限／消費期限は商品ごとに異なります。ご注意ください。1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月1日限定】チャージで2人に1人！青森県産りんごが当たる！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/01 00:00\"}]]}],\"$L2b\",[\"$\",\"$L2c\",null,{\"htmlContent\":\"$2d\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/security-policy\",\"children\":\"情報セキュリティ方針\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/faq\",\"children\":\"よくある質問\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/contact\",\"children\":\"お問い合わせ\"}]]}],[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-5 md:flex-row md:flex-wrap md:gap-x-7 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/login/gamble-notice\",\"className\":\"flex items-center gap-2\",\"children\":[[\"$\",\"div\",null,{\"children\":\"車券の購入は20歳になってから、競輪は適度に楽しみましょう\"}],[\"$\",\"svg\",null,{\"width\":8,\"height\":12,\"viewBox\":\"0 0 8 12\",\"fill\":\"none\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":\"$L2e\"}]]}],\"$L2f\",\"$L30\"]}],\"$L31\"]}]}]]}]]}],\"$L32\"]}]"
             }
           ],
           "link_version": 1
@@ -5322,139 +5450,12 @@
             }
           ],
           "link_version": 1
-        },
-        {
-          "title": "15:00 【競輪は夜もアツイ！】「ミッドナイト競輪」のご紹介",
-          "url": "https://bet.minnano-keirin.com/info/3360",
-          "date": "2026-11-30",
-          "feed": "minnano",
-          "site": "みんなの競輪",
-          "section": "お知らせ",
-          "new": false,
-          "body": [
-            "Tb29,",
-            "【真夜中の競輪！「ミッドナイト競輪」とは？】",
-            "夜～深夜の時間帯（20時30分頃～23時30分頃）に開催されているレースです。",
-            "通常開催と異なり無観客で行われ、インターネット投票のみでの車券発売となります。",
-            "競輪投票サービス 「みんなの競輪」におきましては、全開催・全レースの車券を発売しています。",
-            "【「ミッドナイト競輪」のここが面白い！】",
-            "・レースとレースの間隔は20分程度に設定されており、テンポよく楽しめます。",
-            "・ほとんどの開催はA級戦／ガールズケイリンで行われるため、周回数が少なくスピーディーに楽しめます。",
-            "※一部開催でS級戦実施あり",
-            "・原則7車立てで行われるほか、1番車にそのレースで競走得点が最も高い選手が入るため、予想がしやすいです。",
-            "【「ミッドナイト競輪」の特徴】",
-            "・1番車の勝率が最も高く、ガールズケイリンでは50％を超えています。",
-            "・A級戦は自力選手が有利となることが多く、二分戦では周回中に前の位置を取った選手が特に有利です。",
-            "【独自の競輪AI予想も参考に投票しよう！】",
-            "みんなの競輪の総合情報サイト「輪pedia」では、「ミッドナイト競輪」のAI予想情報を毎日掲載中！",
-            "ぜひこちらもご参考に、ミッドナイト競輪をお楽しみください。",
-            "輪Pedia AI予想情報はこちら！",
-            "↓2026年12月「ミッドナイト競輪」開催スケジュール↓",
-            "1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L28\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L29\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【競輪は夜もアツイ！】「ミッドナイト競輪」のご紹介\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/11/30 15:00\"}]]}],false,[\"$\",\"$L2a\",null,{\"htmlContent\":\"$2b\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L29\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L29\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L29\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L29\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],\"$L2c\",\"$L2d\",\"$L2e\"]}],\"$L2f\",\"$L30\"]}]}]]}]]}],\"$L31\"]}]"
-          ],
-          "note": "",
-          "body_extractor": "minnano-flight-v2",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "Tb29,"
-            },
-            {
-              "type": "text",
-              "text": "【真夜中の競輪！「ミッドナイト競輪」とは？】"
-            },
-            {
-              "type": "text",
-              "text": "夜～深夜の時間帯（20時30分頃～23時30分頃）に開催されているレースです。"
-            },
-            {
-              "type": "text",
-              "text": "通常開催と異なり無観客で行われ、インターネット投票のみでの車券発売となります。"
-            },
-            {
-              "type": "text",
-              "text": "競輪投票サービス 「みんなの競輪」におきましては、全開催・全レースの車券を発売しています。"
-            },
-            {
-              "type": "text",
-              "text": "【「ミッドナイト競輪」のここが面白い！】"
-            },
-            {
-              "type": "text",
-              "text": "・レースとレースの間隔は20分程度に設定されており、テンポよく楽しめます。"
-            },
-            {
-              "type": "text",
-              "text": "・ほとんどの開催はA級戦／ガールズケイリンで行われるため、周回数が少なくスピーディーに楽しめます。"
-            },
-            {
-              "type": "text",
-              "text": "※一部開催でS級戦実施あり"
-            },
-            {
-              "type": "text",
-              "text": "・原則7車立てで行われるほか、1番車にそのレースで競走得点が最も高い選手が入るため、予想がしやすいです。"
-            },
-            {
-              "type": "text",
-              "text": "【「ミッドナイト競輪」の特徴】"
-            },
-            {
-              "type": "text",
-              "text": "・1番車の勝率が最も高く、ガールズケイリンでは50％を超えています。"
-            },
-            {
-              "type": "text",
-              "text": "・A級戦は自力選手が有利となることが多く、二分戦では周回中に前の位置を取った選手が特に有利です。"
-            },
-            {
-              "type": "text",
-              "text": "【独自の競輪AI予想も参考に投票しよう！】"
-            },
-            {
-              "type": "text",
-              "text": "みんなの競輪の総合情報サイト「輪pedia」では、「ミッドナイト競輪」のAI予想情報を毎日掲載中！"
-            },
-            {
-              "type": "text",
-              "text": "ぜひこちらもご参考に、ミッドナイト競輪をお楽しみください。"
-            },
-            {
-              "type": "text",
-              "text": "輪Pedia AI予想情報はこちら！"
-            },
-            {
-              "type": "text",
-              "text": "↓2026年12月「ミッドナイト競輪」開催スケジュール↓"
-            },
-            {
-              "type": "text",
-              "text": "1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L28\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L29\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【競輪は夜もアツイ！】「ミッドナイト競輪」のご紹介\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/11/30 15:00\"}]]}],false,[\"$\",\"$L2a\",null,{\"htmlContent\":\"$2b\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L29\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L29\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L29\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L29\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],\"$L2c\",\"$L2d\",\"$L2e\"]}],\"$L2f\",\"$L30\"]}]}]]}]]}],\"$L31\"]}]"
-            },
-            {
-              "type": "image",
-              "src": "images/55a06807ebb8651e770f13ea.jpg",
-              "caption": ""
-            },
-            {
-              "type": "image",
-              "src": "images/31726c46694fb51e1a593ca2.png",
-              "caption": ""
-            },
-            {
-              "type": "image",
-              "src": "images/792b797d9321ac80dc954674.png",
-              "caption": ""
-            }
-          ],
-          "link_version": 1
         }
       ]
     },
     "tipstar": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
         {
           "title": "【12/4～12/15】ちょこっとチャージでちょこっといいこと",
@@ -8588,7 +8589,7 @@
     },
     "pist6": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
         {
           "title": "2026年11月・12月のイベントスケジュールのご案内",
@@ -10600,7 +10601,7 @@
     },
     "betimo": {
       "status": "ok",
-      "last_success": "2026-12-08T13:46:17.695654+09:00",
+      "last_success": "2026-12-09T10:37:53.362207+09:00",
       "items": [
         {
           "title": "Betimo、みんなの銀行と「金融を活用した価値共創にかかる基本合意書」を締結",
