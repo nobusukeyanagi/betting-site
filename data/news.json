@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated": "2026-12-11T16:54:22.412114+09:00",
+  "updated": "2026-12-12T16:59:51.651680+09:00",
   "feeds": {
     "gamboo": {
       "status": "unavailable",
@@ -1902,7 +1902,7 @@
     },
     "kdreams": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "12/12～12/14【広島競輪F1】～12月13日（開催2日目）は、準決勝6連チャン！～",
@@ -1911,7 +1911,7 @@
           "feed": "kdreams",
           "site": "楽天Kドリームス",
           "section": "インフォメーション",
-          "new": true,
+          "new": false,
           "body": [
             "＼12/12~12/14 広島競輪F1／",
             "2日目(12/13)の 準決勝 は 6連チャン ‼️ 🚴7R～9R A級準決勝🔥 🚴10R～12R S級準決勝🔥",
@@ -1925,6 +1925,7 @@
             "※回線の状況により、映像・音声の乱れなど生じる場合がございます。"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2023,7 +2024,6 @@
               "text": "※回線の状況により、映像・音声の乱れなど生じる場合がございます。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2415,8 +2415,167 @@
     },
     "chariloto": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
+        {
+          "title": "12/16（水）「当たるんです」システムメンテナンスについて",
+          "url": "https://www.chariloto.com/articles/7637",
+          "date": "2026-12-12",
+          "feed": "chariloto",
+          "site": "チャリロト",
+          "section": "ニュース",
+          "new": true,
+          "body": [
+            "システムメンテナンスの為、下記日時におきましてオートレース重勝式投票券「当たるんです」が購入いただけません。",
+            "・2026年12月16日（水）17:50～19:10",
+            "お客様にはご迷惑をお掛けしますが、ご理解のほどよろしくお願いいたします。"
+          ],
+          "note": "",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "システムメンテナンスの為、下記日時におきましてオートレース重勝式投票券「当たるんです」が購入いただけません。"
+            },
+            {
+              "type": "text",
+              "text": "・2026年12月16日（水）17:50～19:10"
+            },
+            {
+              "type": "text",
+              "text": "お客様にはご迷惑をお掛けしますが、ご理解のほどよろしくお願いいたします。"
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
+        {
+          "title": "12/14（月）広島FⅠ 最終日レースプログラムについて【#決戦は昼休み】",
+          "url": "https://www.chariloto.com/articles/7635",
+          "date": "2026-12-12",
+          "feed": "chariloto",
+          "site": "チャリロト",
+          "section": "ニュース",
+          "new": true,
+          "body": [
+            "いつもチャリロトをご利用いただき、ありがとうございます。",
+            "12月14日（月）に広島競輪場で開催されるFⅠ「サテライト山陽カップ／スポーツニッポン杯争奪戦／ＣＴＣ杯」最終日については、",
+            "いつものレースプログラムとは異なっております。",
+            "【発走予定時刻】",
+            "A級準決勝",
+            "5R",
+            "12:57",
+            "より多くのお客様にお楽しみいただけるよう、決勝レースを上記の時間帯に実施いたします。",
+            "お昼休みのリフレッシュや、ランチと合わせて競輪をお楽しみください。",
+            "［#決戦は昼休み］",
+            "のX投稿はこちら！"
+          ],
+          "note": "",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "いつもチャリロトをご利用いただき、ありがとうございます。"
+            },
+            {
+              "type": "text",
+              "text": "12月14日（月）に広島競輪場で開催されるFⅠ「サテライト山陽カップ／スポーツニッポン杯争奪戦／ＣＴＣ杯」最終日については、"
+            },
+            {
+              "type": "text",
+              "text": "いつものレースプログラムとは異なっております。"
+            },
+            {
+              "type": "text",
+              "text": "【発走予定時刻】"
+            },
+            {
+              "type": "text",
+              "text": "A級準決勝"
+            },
+            {
+              "type": "text",
+              "text": "5R"
+            },
+            {
+              "type": "text",
+              "text": "12:57"
+            },
+            {
+              "type": "text",
+              "text": "より多くのお客様にお楽しみいただけるよう、決勝レースを上記の時間帯に実施いたします。"
+            },
+            {
+              "type": "text",
+              "text": "お昼休みのリフレッシュや、ランチと合わせて競輪をお楽しみください。"
+            },
+            {
+              "type": "text",
+              "text": "［#決戦は昼休み］"
+            },
+            {
+              "type": "text",
+              "text": "のX投稿はこちら！"
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
+        {
+          "title": "12/13（日）広島FⅠ 2日目レースプログラムについて【#SURVIVAL6】",
+          "url": "https://www.chariloto.com/articles/7634",
+          "date": "2026-12-12",
+          "feed": "chariloto",
+          "site": "チャリロト",
+          "section": "ニュース",
+          "new": true,
+          "body": [
+            "7R ｜ 13:38",
+            "8R ｜ 14:05",
+            "9R ｜ 14:33",
+            "10R ｜ 15:01",
+            "11R ｜ 15:31",
+            "12R ｜ 16:02",
+            "［#SURVIVAL6］ のX投稿はこちら！"
+          ],
+          "note": "",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "7R ｜ 13:38"
+            },
+            {
+              "type": "text",
+              "text": "8R ｜ 14:05"
+            },
+            {
+              "type": "text",
+              "text": "9R ｜ 14:33"
+            },
+            {
+              "type": "text",
+              "text": "10R ｜ 15:01"
+            },
+            {
+              "type": "text",
+              "text": "11R ｜ 15:31"
+            },
+            {
+              "type": "text",
+              "text": "12R ｜ 16:02"
+            },
+            {
+              "type": "text",
+              "text": "［#SURVIVAL6］ のX投稿はこちら！",
+              "links": [
+                {
+                  "text": "［#SURVIVAL6］",
+                  "href": "https://x.com/hashtag/SURVIVAL6?src=hashtag_click"
+                }
+              ]
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
         {
           "title": "12月第1回 月間キャッシュバック実施日程のお知らせ",
           "url": "https://www.chariloto.com/articles/7642",
@@ -2424,13 +2583,14 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "月額キャッシュバック対象集計期間 ｜ 月額キャッシュバック日",
             "2026年12月1日～12月10日投票分 ｜ 2026年12月12日（土）",
             "＜ランクアップ制度及びキャッシュバック率の変更＞"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2445,7 +2605,6 @@
               "text": "＜ランクアップ制度及びキャッシュバック率の変更＞"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2455,7 +2614,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "いつもチャリロトをご利用いただきありがとうございます。",
             "2026年12月11日付で、プライバシーポリシーを一部改定いたします。",
@@ -2466,6 +2625,7 @@
             "これからも引き続きチャリロトをよろしくお願いいたします。"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2502,7 +2662,6 @@
               "text": "これからも引き続きチャリロトをよろしくお願いいたします。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2813,209 +2972,6 @@
             }
           ],
           "link_version": 1
-        },
-        {
-          "title": "【200名様にちゃんぽんが当たる！】佐世保G3「九十九島賞争奪戦」投票キャンペーン！",
-          "url": "https://www.chariloto.com/articles/7566",
-          "date": "2026-12-08",
-          "feed": "chariloto",
-          "site": "チャリロト",
-          "section": "ニュース",
-          "new": false,
-          "body": [
-            "キャンペーンに応募する",
-            "会員登録はこちら",
-            "いつもチャリロトをご利用いただき、ありがとうございます。",
-            "12月10日（木）～ 12月13日（日）に佐世保競輪場で開催されるG3「九十九島賞争奪戦」にて、",
-            "合計1万円以上投票",
-            "していただいたネット会員様の中から",
-            "抽選で200名様",
-            "に",
-            "「ぺーちゃんねる」でもおなじみの加藤慎平さんオススメの長崎ちゃんぽん",
-            "をプレゼントいたします！",
-            "かん水を使わず生麺をじっくり熟成・乾燥させたノンフライ麺に、旨みたっぷりの豚骨ベーススープが絶妙に絡み合います。",
-            "お好みの野菜や魚介を合わせて、ご自宅で本格的な一杯をお楽しみください。",
-            "【内容】",
-            "・ちゃんぽん麺：80g × 24食",
-            "・長崎ちゃんぽんスープ：19.5g × 24袋",
-            "岐阜のレジェンド・元グランプリレーサー加藤慎平さんより",
-            "佐世保の熱いレースと一緒に楽しんでほしいのが、長崎名物の「長崎ちゃんぽん」！",
-            "野菜の甘み、魚介の風味、豚骨のコク。",
-            "個性の違う具材が一つの丼の中で合わさって最高の味を生み出すところは、",
-            "たくさんの人と一緒に「ぺーちゃんねる」を作り上げている今の僕にも通じるものがあるんですよね。",
-            "現役時代からお世話になってきた、心も身体も満たされる一杯。",
-            "皆さんもぜひ、この本場の味をゲットしてください！"
-          ],
-          "note": "",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "キャンペーンに応募する"
-            },
-            {
-              "type": "text",
-              "text": "会員登録はこちら"
-            },
-            {
-              "type": "text",
-              "text": "いつもチャリロトをご利用いただき、ありがとうございます。"
-            },
-            {
-              "type": "text",
-              "text": "12月10日（木）～ 12月13日（日）に佐世保競輪場で開催されるG3「九十九島賞争奪戦」にて、"
-            },
-            {
-              "type": "text",
-              "text": "合計1万円以上投票"
-            },
-            {
-              "type": "text",
-              "text": "していただいたネット会員様の中から"
-            },
-            {
-              "type": "text",
-              "text": "抽選で200名様"
-            },
-            {
-              "type": "text",
-              "text": "に"
-            },
-            {
-              "type": "text",
-              "text": "「ぺーちゃんねる」でもおなじみの加藤慎平さんオススメの長崎ちゃんぽん"
-            },
-            {
-              "type": "text",
-              "text": "をプレゼントいたします！"
-            },
-            {
-              "type": "text",
-              "text": "かん水を使わず生麺をじっくり熟成・乾燥させたノンフライ麺に、旨みたっぷりの豚骨ベーススープが絶妙に絡み合います。"
-            },
-            {
-              "type": "text",
-              "text": "お好みの野菜や魚介を合わせて、ご自宅で本格的な一杯をお楽しみください。"
-            },
-            {
-              "type": "text",
-              "text": "【内容】"
-            },
-            {
-              "type": "text",
-              "text": "・ちゃんぽん麺：80g × 24食"
-            },
-            {
-              "type": "text",
-              "text": "・長崎ちゃんぽんスープ：19.5g × 24袋"
-            },
-            {
-              "type": "image",
-              "src": "images/2337afe44bf203d91815c48c.jpg",
-              "caption": ""
-            },
-            {
-              "type": "text",
-              "text": "岐阜のレジェンド・元グランプリレーサー加藤慎平さんより"
-            },
-            {
-              "type": "text",
-              "text": "佐世保の熱いレースと一緒に楽しんでほしいのが、長崎名物の「長崎ちゃんぽん」！"
-            },
-            {
-              "type": "text",
-              "text": "野菜の甘み、魚介の風味、豚骨のコク。"
-            },
-            {
-              "type": "text",
-              "text": "個性の違う具材が一つの丼の中で合わさって最高の味を生み出すところは、"
-            },
-            {
-              "type": "text",
-              "text": "たくさんの人と一緒に「ぺーちゃんねる」を作り上げている今の僕にも通じるものがあるんですよね。"
-            },
-            {
-              "type": "text",
-              "text": "現役時代からお世話になってきた、心も身体も満たされる一杯。"
-            },
-            {
-              "type": "text",
-              "text": "皆さんもぜひ、この本場の味をゲットしてください！"
-            }
-          ],
-          "link_version": 1
-        },
-        {
-          "title": "【メンテナンス】12/8（火）レース終了後のサービスメンテナンスについて",
-          "url": "https://www.chariloto.com/articles/7632",
-          "date": "2026-12-08",
-          "feed": "chariloto",
-          "site": "チャリロト",
-          "section": "ニュース",
-          "new": false,
-          "body": [
-            "いつもチャリロトをご利用いただきありがとうございます。",
-            "下記の期間におきまして、システムメンテナンス実施に伴いサービスが停止いたしますので、お知らせいたします。",
-            "＜期間＞ 2026年12月8日（火） レース終了後～2時間半程度 ※メンテナンス時間は状況により前後する可能性がございます。",
-            "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
-          ],
-          "note": "",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "いつもチャリロトをご利用いただきありがとうございます。"
-            },
-            {
-              "type": "text",
-              "text": "下記の期間におきまして、システムメンテナンス実施に伴いサービスが停止いたしますので、お知らせいたします。"
-            },
-            {
-              "type": "text",
-              "text": "＜期間＞ 2026年12月8日（火） レース終了後～2時間半程度 ※メンテナンス時間は状況により前後する可能性がございます。"
-            },
-            {
-              "type": "text",
-              "text": "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
-            }
-          ],
-          "link_version": 1
-        },
-        {
-          "title": "【アプリ・メンテナンス】12/8（火）レース終了後のサービスメンテナンスについて",
-          "url": "https://www.chariloto.com/articles/7631",
-          "date": "2026-12-08",
-          "feed": "chariloto",
-          "site": "チャリロト",
-          "section": "ニュース",
-          "new": false,
-          "body": [
-            "いつもチャリロトをご利用いただきありがとうございます。",
-            "システムメンテナンス実施に伴い、下記の期間チャリロトアプリでもメンテナンスを実施いたします。 メンテナンス中はアプリをご利用いただけませんのでご注意ください。",
-            "＜期間＞ 2026年12月8日（火） レース終了後～2時間半程度 ※メンテナンス時間は状況により前後する可能性がございます。",
-            "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
-          ],
-          "note": "",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "いつもチャリロトをご利用いただきありがとうございます。"
-            },
-            {
-              "type": "text",
-              "text": "システムメンテナンス実施に伴い、下記の期間チャリロトアプリでもメンテナンスを実施いたします。 メンテナンス中はアプリをご利用いただけませんのでご注意ください。"
-            },
-            {
-              "type": "text",
-              "text": "＜期間＞ 2026年12月8日（火） レース終了後～2時間半程度 ※メンテナンス時間は状況により前後する可能性がございます。"
-            },
-            {
-              "type": "text",
-              "text": "お客様にはご不便をおかけいたしますが、ご承知おきいただきますようお願い申し上げます。 今後ともチャリロトをどうぞよろしくお願いいたします。"
-            }
-          ],
-          "link_version": 1
         }
       ]
     },
@@ -3027,7 +2983,7 @@
     },
     "autorace-campaign": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "情報 1年の感謝を込めて！年末大感謝祭キャンペーン ～31日(木)",
@@ -3193,7 +3149,7 @@
     },
     "autorace-event": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "情報 【選手からドリンク提供も！】12/5(土)・12(土)・20(日)「HUB川口店」にて選手出演イベント開催！",
@@ -3753,12 +3709,12 @@
     },
     "autorace-update": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": []
     },
     "netkeirin": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "お知らせ 【重要】メールアドレス・パスワード設定のお願い",
@@ -3767,7 +3723,7 @@
           "feed": "netkeirin",
           "site": "netkeirin",
           "section": "キャンペーン・お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "いつもnetkeirinをご利用いただき、誠にありがとうございます。",
             "お客様の大切なデータを今後も安心してご利用いただくため、メールアドレス・パスワードの設定をお願いいたします。",
@@ -3789,6 +3745,7 @@
           ],
           "note": "",
           "body_extractor": "notice-v1",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -3859,7 +3816,6 @@
               "text": "今後とも、netkeirinをよろしくお願いいたします。"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -4146,7 +4102,7 @@
     },
     "minnano": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "00:00 【12月11日限定】チャージで2人に1人！海鮮丼セットが当たる！",
@@ -4155,7 +4111,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "T9f1,",
             "※発送元：山内鮮魚店",
@@ -4189,6 +4145,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -4307,7 +4264,6 @@
               "text": "※賞味期限／消費期限は商品ごとに異なります。ご注意ください。1a:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12月11日限定】チャージで2人に1人！海鮮丼セットが当たる！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/11 00:00\"}]]}],\"$L2b\",[\"$\",\"$L2c\",null,{\"htmlContent\":\"$2d\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/security-policy\",\"children\":\"情報セキュリティ方針\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/faq\",\"children\":\"よくある質問\"}],[\"$\",\"$L2a\",null,{\"href\":\"/mypage/contact\",\"children\":\"お問い合わせ\"}]]}],[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-5 md:flex-row md:flex-wrap md:gap-x-7 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/login/gamble-notice\",\"className\":\"flex items-center gap-2\",\"children\":[[\"$\",\"div\",null,{\"children\":\"車券の購入は20歳になってから、競輪は適度に楽しみましょう\"}],[\"$\",\"svg\",null,{\"width\":8,\"height\":12,\"viewBox\":\"0 0 8 12\",\"fill\":\"none\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M2 5.24537e-07L8 6L2 12L0.6 10.6L5.2 6L0.599999 1.4L2 5.24537e-07Z\",\"fill\":\"white\"}]}]]}],[\"$\",\"$L2a\",null,{\"href\":\"/login/gambling-addiction\",\"className\":\"flex items-center gap-2\",\"children\":[[\"$\",\"div\",null,{\"children\":\"車券の購入にのめり込む不安のある方のご相談\"}],[\"$\",\"svg\",null,{\"width\":8,\"height\":12,\"viewBox\":\"0 0 8 12\",\"fill\":\"none\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":\"$L2e\"}]]}],\"$L2f\"]}],\"$L30\"]}]}]]}]]}],\"$L31\"]}]"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -5314,7 +5270,7 @@
     },
     "tipstar": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "【12/4～12/15】ちょこっとチャージでちょこっといいこと",
@@ -8448,7 +8404,7 @@
     },
     "pist6": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "2026年11月・12月のイベントスケジュールのご案内",
@@ -10460,7 +10416,7 @@
     },
     "betimo": {
       "status": "ok",
-      "last_success": "2026-12-11T16:54:22.412114+09:00",
+      "last_success": "2026-12-12T16:59:51.651680+09:00",
       "items": [
         {
           "title": "Betimo、みんなの銀行と「金融を活用した価値共創にかかる基本合意書」を締結",
