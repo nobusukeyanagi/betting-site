@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated": "2026-12-20T04:29:14.220431+09:00",
+  "updated": "2026-12-21T04:45:59.652180+09:00",
   "feeds": {
     "gamboo": {
       "status": "unavailable",
@@ -1902,7 +1902,7 @@
     },
     "kdreams": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "【復旧】【全サービス対象】メンテナンスに伴うサービス停止のお知らせ(12/17 22時～)",
@@ -2375,8 +2375,64 @@
     },
     "chariloto": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
+        {
+          "title": "【当たるんです】12/21～12/23「当たるんです4」抽選について",
+          "url": "https://www.chariloto.com/articles/7670",
+          "date": "2026-12-20",
+          "feed": "chariloto",
+          "site": "チャリロト",
+          "section": "ニュース",
+          "new": true,
+          "body": [
+            "明日12/21～12/23の「当たるんです4（デイ開催）」は、7車立てになったため、当選金額及び当選確率が変更となっております。",
+            "変更内容は以下となります。",
+            "=========================================",
+            "理由：12月21日～23日 7車立てレースになったため",
+            "当選確率：2401分の1で当選（7×7×7×7）",
+            "当選金額：当たるんです4→840,350円",
+            "=========================================",
+            "今後ともチャリロトをどうぞよろしくお願いいたします。"
+          ],
+          "note": "",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "明日12/21～12/23の「当たるんです4（デイ開催）」は、7車立てになったため、当選金額及び当選確率が変更となっております。"
+            },
+            {
+              "type": "text",
+              "text": "変更内容は以下となります。"
+            },
+            {
+              "type": "text",
+              "text": "========================================="
+            },
+            {
+              "type": "text",
+              "text": "理由：12月21日～23日 7車立てレースになったため"
+            },
+            {
+              "type": "text",
+              "text": "当選確率：2401分の1で当選（7×7×7×7）"
+            },
+            {
+              "type": "text",
+              "text": "当選金額：当たるんです4→840,350円"
+            },
+            {
+              "type": "text",
+              "text": "========================================="
+            },
+            {
+              "type": "text",
+              "text": "今後ともチャリロトをどうぞよろしくお願いいたします。"
+            }
+          ],
+          "media_version": 1,
+          "link_version": 1
+        },
         {
           "title": "【Perfecta Navi】レースレポート掲載中！【山陽オートG1】",
           "url": "https://www.chariloto.com/articles/7669",
@@ -2384,7 +2440,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "山陽オートG1「第61回スピード王決定戦」",
             "4日目",
@@ -2392,6 +2448,7 @@
             "PerfectaNavi"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2415,7 +2472,6 @@
               "caption": ""
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2425,7 +2481,7 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "日程 ｜ 開催場 ｜ 対象レース ｜ レース区分",
             "12/21（月） ｜ 豊橋F1 ｜ 11R ｜ Ａ級決勝",
@@ -2478,6 +2534,7 @@
             "12R ｜ Ｓ級決勝"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2676,7 +2733,6 @@
               "text": "12R ｜ Ｓ級決勝"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -2686,12 +2742,13 @@
           "feed": "chariloto",
           "site": "チャリロト",
           "section": "ニュース",
-          "new": true,
+          "new": false,
           "body": [
             "2026年12月29日に、いわき平競輪場にて開催されるガールズグランプリ2026（GP）。 12月16日に行われた共同記者会見後に撮影した7選手の特別インタビューを公開中です！",
             "頂上決戦に挑むガールズケイリン7選手に直撃しました。 ぜひ、ご覧ください！"
           ],
           "note": "",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -2707,7 +2764,6 @@
               "text": "頂上決戦に挑むガールズケイリン7選手に直撃しました。 ぜひ、ご覧ください！"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -3053,143 +3109,6 @@
             }
           ],
           "link_version": 1
-        },
-        {
-          "title": "PayPay・au PAY・d払いでポイントが貯まる！チャリロト決済ガイド",
-          "url": "https://www.chariloto.com/articles/7570",
-          "date": "2026-12-17",
-          "feed": "chariloto",
-          "site": "チャリロト",
-          "section": "ニュース",
-          "new": false,
-          "body": [
-            "いつもチャリロトをご利用いただき、ありがとうございます。 実はチャリロト、いつものスマホ決済でチャージするだけで ポイントが通常よりお得に貯まる のをご存知ですか？ ここではポイントアップの内容や多彩な決済手段をご紹介します！",
-            "1. スマホ決済でチャージ！ポイントがざくざく貯まる",
-            "決済サービス ｜ 実質付与率 ｜ ポイント付与内容",
-            "NEW! PayPay残高 ｜ 1.0％ ※1 ※1 通常付与率0.5％＋追加0.5％の合算例。通常付与率はPayPayの利用状況により異なる。 ｜ 通常ポイントに加えて、 チャージ額の0.5％分のPayPayポイントを追加付与 ※2 ・付与上限：上限なし ・付与時期：お支払いの翌日から起算して30日後 ※2 追加付与されるPayPayポイントは、200円チャージごとに1ポイントを付与。 ｜ au PAY ｜ 1.5％ ｜ 通常ポイント ＋ 200円ごとに2ポイント付与 ｜ d払い ｜ 1.5％ ｜ 通常ポイント ※ ＋ 100円ごとに1ポイント付与 ※ d払いをご利用いただくと200円（税込）につき、1ポイント（0.5%）進呈されるポイント。",
-            "2. スマホ決済以外も充実！選べるチャージ方法",
-            "「スマホ決済はあまり使わない」「普段のクレジットカードや銀行口座から直接入金したい」という方も安心。 チャリロトは多彩なチャージ方法に対応しています。",
-            "クレジットカード",
-            "VISA / Mastercard / JCB",
-            "スマホ決済・電子マネー",
-            "PayPay残高 / au PAY / d払い / Apple Pay / メルペイ",
-            "銀行口座（ネットバンキング・ATM）",
-            "● 都市銀行・ゆうちょ / ゆうちょ銀行、三菱UFJ銀行、三井住友銀行、みずほ銀行",
-            "● ネットバンク / PayPay銀行、イオン銀行、ソニー銀行、GMOあおぞらネット銀行 など",
-            "● 地方銀行 / 横浜銀行、千葉銀行、静岡銀行、福岡銀行 など全国の地銀に対応",
-            "● ATM決済 / Pay-easy（ペイジー）対応ATMから現金入金可能",
-            "※その他多数の金融機関に対応（信用金庫はご利用いただけません）",
-            "コンビニ決済",
-            "ファミリーマート / ローソン / ミニストップ / セイコーマート",
-            "的中した「払戻金」からの再チャージ",
-            "レースで的中した配当をそのままチャリカへチャージ。",
-            "さっそくチャージして投票へ！",
-            "ご自身に合った決済方法を選んで、お得に競輪・オートレースをお楽しみください。",
-            "チャリカへチャージする"
-          ],
-          "note": "",
-          "media_version": 1,
-          "blocks": [
-            {
-              "type": "text",
-              "text": "いつもチャリロトをご利用いただき、ありがとうございます。 実はチャリロト、いつものスマホ決済でチャージするだけで ポイントが通常よりお得に貯まる のをご存知ですか？ ここではポイントアップの内容や多彩な決済手段をご紹介します！"
-            },
-            {
-              "type": "text",
-              "text": "1. スマホ決済でチャージ！ポイントがざくざく貯まる"
-            },
-            {
-              "type": "text",
-              "text": "決済サービス ｜ 実質付与率 ｜ ポイント付与内容"
-            },
-            {
-              "type": "text",
-              "text": "NEW! PayPay残高 ｜ 1.0％ ※1 ※1 通常付与率0.5％＋追加0.5％の合算例。通常付与率はPayPayの利用状況により異なる。 ｜ 通常ポイントに加えて、 チャージ額の0.5％分のPayPayポイントを追加付与 ※2 ・付与上限：上限なし ・付与時期：お支払いの翌日から起算して30日後 ※2 追加付与されるPayPayポイントは、200円チャージごとに1ポイントを付与。 ｜ au PAY ｜ 1.5％ ｜ 通常ポイント ＋ 200円ごとに2ポイント付与 ｜ d払い ｜ 1.5％ ｜ 通常ポイント ※ ＋ 100円ごとに1ポイント付与 ※ d払いをご利用いただくと200円（税込）につき、1ポイント（0.5%）進呈されるポイント。"
-            },
-            {
-              "type": "text",
-              "text": "2. スマホ決済以外も充実！選べるチャージ方法"
-            },
-            {
-              "type": "text",
-              "text": "「スマホ決済はあまり使わない」「普段のクレジットカードや銀行口座から直接入金したい」という方も安心。 チャリロトは多彩なチャージ方法に対応しています。"
-            },
-            {
-              "type": "text",
-              "text": "クレジットカード"
-            },
-            {
-              "type": "text",
-              "text": "VISA / Mastercard / JCB"
-            },
-            {
-              "type": "text",
-              "text": "スマホ決済・電子マネー"
-            },
-            {
-              "type": "text",
-              "text": "PayPay残高 / au PAY / d払い / Apple Pay / メルペイ"
-            },
-            {
-              "type": "text",
-              "text": "銀行口座（ネットバンキング・ATM）"
-            },
-            {
-              "type": "text",
-              "text": "● 都市銀行・ゆうちょ / ゆうちょ銀行、三菱UFJ銀行、三井住友銀行、みずほ銀行"
-            },
-            {
-              "type": "text",
-              "text": "● ネットバンク / PayPay銀行、イオン銀行、ソニー銀行、GMOあおぞらネット銀行 など"
-            },
-            {
-              "type": "text",
-              "text": "● 地方銀行 / 横浜銀行、千葉銀行、静岡銀行、福岡銀行 など全国の地銀に対応"
-            },
-            {
-              "type": "text",
-              "text": "● ATM決済 / Pay-easy（ペイジー）対応ATMから現金入金可能"
-            },
-            {
-              "type": "text",
-              "text": "※その他多数の金融機関に対応（信用金庫はご利用いただけません）"
-            },
-            {
-              "type": "text",
-              "text": "コンビニ決済"
-            },
-            {
-              "type": "text",
-              "text": "ファミリーマート / ローソン / ミニストップ / セイコーマート"
-            },
-            {
-              "type": "text",
-              "text": "的中した「払戻金」からの再チャージ"
-            },
-            {
-              "type": "text",
-              "text": "レースで的中した配当をそのままチャリカへチャージ。"
-            },
-            {
-              "type": "text",
-              "text": "さっそくチャージして投票へ！"
-            },
-            {
-              "type": "text",
-              "text": "ご自身に合った決済方法を選んで、お得に競輪・オートレースをお楽しみください。"
-            },
-            {
-              "type": "text",
-              "text": "チャリカへチャージする",
-              "links": [
-                {
-                  "text": "チャリカへチャージする",
-                  "href": "https://www.charica.jp/login"
-                }
-              ]
-            }
-          ],
-          "link_version": 1
         }
       ]
     },
@@ -3201,7 +3120,7 @@
     },
     "autorace-campaign": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "情報 1年の感謝を込めて！年末大感謝祭キャンペーン ～31日(木)",
@@ -3367,7 +3286,7 @@
     },
     "autorace-event": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "情報 【選手サイン入りグッズがもらえる！】「直撃！前検フラッシュインタビュー（スーパースターフェスタ2026）」選手への質問大募集！",
@@ -3943,12 +3862,12 @@
     },
     "autorace-update": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": []
     },
     "netkeirin": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "リリース 【競輪予想】競輪歴30年、渾身の3連単1点勝負！ 新予想家「かわちゃんマン」がウマい車券に登場！",
@@ -4887,7 +4806,7 @@
     },
     "minnano": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "00:10 【12/28～12/30限定】KEIRINグランプリ2026特別企画！豪華賞品1年分が当たる 年末運試しキャンペーン！",
@@ -4896,7 +4815,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "Teee,",
             "年末の競輪総決算！「KEIRINグランプリ2026」の開催を記念して、豪華賞品が当たるキャンペーンを開催します！",
@@ -4938,6 +4857,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -5088,7 +5008,6 @@
               "text": "※キャンペーンの内容・開催期間・賞品発送時期は予告なく変更となる場合があり、キャンペーンを中止する場合もございます。1b:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L2a\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2b\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12/28～12/30限定】KEIRINグランプリ2026特別企画！豪華賞品1年分が当たる 年末運試しキャンペーン！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/20 00:10\"}]]}],\"$L2c\",[\"$\",\"$L2d\",null,{\"htmlContent\":\"$2e\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2b\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2b\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2b\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2b\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],[\"$\",\"$L2b\",null,{\"href\":\"/about/security-policy\",\"children\":\"情報セキュリティ方針\"}],[\"$\",\"$L2b\",null,{\"href\":\"/mypage/faq\",\"children\":\"よくある質問\"}],[\"$\",\"$L2b\",null,{\"href\":\"/mypage/contact\",\"children\":\"お問い合わせ\"}]]}],\"$L2f\",\"$L30\"]}]}]]}]]}],\"$L31\"]}]"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -5098,7 +5017,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "T150d,いつも「みんなの競輪」をご利用いただきましてありがとうございます。",
             "12月28日（月）～30日（水）、いわき平競輪場で開催される「KEIRINグランプリ2026」シリーズ。みんなの競輪と輪pediaでは、豪華賞品1年分が当たる抽選や、レジェンド競輪選手による予想など、全7企画をお届けします！",
@@ -5136,6 +5055,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -5275,7 +5195,6 @@
               "caption": ""
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -5285,7 +5204,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "Tf63,いつも「みんなの競輪」をご利用いただきありがとうございます。",
             "「KEIRINグランプリ2026」を開催を記念して、特製クオカードが当たるプレゼントキャンペーンを実施します！",
@@ -5331,6 +5250,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -5497,7 +5417,6 @@
               "text": "1b:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【12/20～12/30限定】KEIRINグランプリ2026開催記念！コード入力で特製クオカードを抽選で10名様にプレゼント！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/20 00:05\"}]]}],false,[\"$\",\"$L2b\",null,{\"htmlContent\":\"$2c\"}]]}]}]}],[\"$\",\"footer\",null,{\"className\":\"hidden md:flex bg-default w-full flex-col gap-5 px-4 py-8 pb-[87px] text-white md:gap-10 md:pb-8\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-col gap-10 text-xs text-white md:gap-6\",\"children\":[[\"$\",\"div\",null,{\"className\":\"grid grid-cols-2 gap-5 md:flex md:flex-wrap md:gap-x-12 md:gap-y-2\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/about\",\"children\":\"運営会社\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/terms\",\"children\":\"利用規約\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/privacy-policy\",\"children\":\"プライバシーポリシー\"}],[\"$\",\"$L2a\",null,{\"href\":\"/about/commercial-transaction\",\"children\":\"特定商取引法に基づく表示\"}],\"$L2d\",\"$L2e\",\"$L2f\"]}],\"$L30\",\"$L31\"]}]}]]}]]}],\"$L32\"]}]"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -5507,7 +5426,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "T12b1,12月28日(月)～12月30日(水)は、「KEIRINグランプリ2026」シリーズ開催！本ページでは、予想に役立つオリジナル攻略データをご紹介！",
             "【「KEIRINグランプリ2026」シリーズ みんなの競輪オリジナル攻略データ】",
@@ -5577,6 +5496,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -5844,7 +5764,6 @@
               "caption": ""
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -5854,7 +5773,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "T2d31,本ページでは、レジェンド競輪選手の「ガールズグランプリ2026 inいわき平競輪場（12/29）」＆「ヤンググランプリ2026 inいわき平競輪場（12/28）」予想を公開いたします！",
             "また、みんなの競輪では「KEIRINグランプリ2026」の開催を記念しまして、「みんなの競輪」特別企画！レジェンド競輪選手が予想する『みんなのKEIRINグランプリ予想2026』も実施中！みんなの予想を参考にして、KEIRINグランプリをもっと楽しもう！！",
@@ -5943,6 +5862,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -6281,7 +6201,6 @@
               "text": "1b:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【GP特別企画】レジェンド競輪選手が「ガールズグランプリ」＆「ヤンググランプリ」大予想！\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/20 00:00\"}]]}],false,[\"$\",\"$L2b\",null,{\"htmlContent\":\"$2c\"}]]}]}]}],\"$L2d\"]}]]}],\"$L2e\"]}]"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         },
         {
@@ -6291,7 +6210,7 @@
           "feed": "minnano",
           "site": "みんなの競輪",
           "section": "お知らせ",
-          "new": true,
+          "new": false,
           "body": [
             "T2292,",
             "12月28日(月)～12月30日(水)、「KEIRINグランプリシリーズ2026 in いわき平競輪場」の開催を記念しまして、「みんなの競輪」特別企画！レジェンド競輪選手が予想する『みんなのKEIRINグランプリ予想2026』を今年も実施します！",
@@ -6350,6 +6269,7 @@
           ],
           "note": "",
           "body_extractor": "minnano-flight-v2",
+          "media_version": 1,
           "blocks": [
             {
               "type": "text",
@@ -6568,14 +6488,13 @@
               "text": "1b:[\"$\",\"div\",null,{\"className\":\"sp-footer-spacing-padding flex min-h-screen flex-col md:pb-0\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex md:flex-1\",\"children\":[[\"$\",\"div\",null,{\"className\":\"hidden md:block\",\"children\":[\"$\",\"$L29\",null,{}]}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col justify-between\",\"children\":[[\"$\",\"div\",null,{\"children\":[\"$\",\"main\",null,{\"className\":\"m-4 mb-24 rounded-xl bg-white p-4 md:m-auto md:mt-[50px] md:mb-20 md:min-h-auto md:w-[789px] md:rounded-2xl md:bg-white md:p-10\",\"children\":[\"$\",\"div\",null,{\"className\":\"text-default flex flex-col gap-4 rounded-lg bg-white\",\"children\":[[\"$\",\"$L2a\",null,{\"href\":\"/info\",\"className\":\"inline-flex items-center gap-2\",\"children\":[[\"$\",\"svg\",null,{\"width\":16,\"height\":16,\"viewBox\":\"0 0 12 20\",\"fill\":\"#888888\",\"xmlns\":\"http://www.w3.org/2000/svg\",\"children\":[\"$\",\"path\",null,{\"d\":\"M10 20L0 10L10 0L11.775 1.775L3.55 10L11.775 18.225L10 20Z\",\"fill\":\"#888888\"}]}],[\"$\",\"span\",null,{\"className\":\"font-[Noto_Sans_JP,sans-serif] text-[14px] leading-[1.5] tracking-[-0.02em] text-[#888888]\",\"children\":\"戻る\"}]]}],[\"$\",\"section\",null,{\"children\":[[\"$\",\"h2\",null,{\"className\":\"text-xl font-bold\",\"children\":\"【GP特別企画】レジェンド競輪選手が予想！『みんなのKEIRINグランプリ予想2026』\"}],[\"$\",\"div\",null,{\"className\":\"text-[#888]\",\"children\":\"2026/12/20 00:00\"}]]}],false,[\"$\",\"$L2b\",null,{\"htmlContent\":\"$2c\"}]]}]}]}],\"$L2d\"]}]]}],\"$L2e\"]}]"
             }
           ],
-          "media_version": 1,
           "link_version": 1
         }
       ]
     },
     "tipstar": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "楽天銀行の臨時メンテナンスのお知らせ",
@@ -9239,7 +9158,7 @@
     },
     "pist6": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "2026年11月・12月のイベントスケジュールのご案内",
@@ -11251,7 +11170,7 @@
     },
     "betimo": {
       "status": "ok",
-      "last_success": "2026-12-20T04:29:14.220431+09:00",
+      "last_success": "2026-12-21T04:45:59.652180+09:00",
       "items": [
         {
           "title": "Betimo、「ヤンググランプリ2026」への協賛を決定",
